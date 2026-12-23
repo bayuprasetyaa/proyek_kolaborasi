@@ -1,3 +1,3 @@
-Nama Lengkap: Feiza Ismi Putri
-Hobi: Baca, Nonton
-Tontonan favorit: Stranger Things, Haikyuu, Anne with an "E", Alice in Borderland
+**Nama Lengkap: Feiza Ismi Putri**
+_Hobi: Baca, Nonton_
+_Tontonan favorit: Stranger Things, Haikyuu, Anne with an "E", Alice in Borderland_
