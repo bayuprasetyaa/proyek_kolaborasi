@@ -4,6 +4,7 @@
 
 ini tabel
 |nama|hobby|
+-----|------|
 |bayu|main catur|
 
 Percobaan **menyematkan** markdown oleh _Darell_
